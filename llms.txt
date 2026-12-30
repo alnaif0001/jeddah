@@ -1,0 +1,60 @@
+# أشياء لا تعرفها عن جدة
+
+> دليل مستقل عن جدة في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-30
+- بيانات الأماكن بصيغة JSON: https://jeddah.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [جدة ليوم وليومين](https://jeddah.naifalduraywish.com/one-day.html): المكيف وقت الحر، والبلد إذا نزلت الشمس، والبحر آخر الليل.
+- [أوقات جدة وأسعارها والمجاني](https://jeddah.naifalduraywish.com/hours-prices.html): البحر والبلد ببلاش، والتذاكر لما تحت السقف.
+- [قطار الحرمين من جدة إلى مكة](https://jeddah.naifalduraywish.com/haramain-train.html): محطتان في جدة، وكل واحدة لها مسافر.
+- [شواطئ جدة العامة](https://jeddah.naifalduraywish.com/beaches.html): تبي تسبح أو تتمشى؟ الجواب يغيّر الشاطئ.
+- [الغوص في جدة](https://jeddah.naifalduraywish.com/diving.html): ثلاثة صفوف مرجان قدام المدينة، وسفن ما عرفت الطريق بينها.
+- [سمك جدة](https://jeddah.naifalduraywish.com/seafood.html): ساعة وحدة في اليوم، والدلال صوته أعلى من السوق.
+- [مطاعم أكل حجازي في جدة](https://jeddah.naifalduraywish.com/hijazi-food.html): مطبخ جاء مع الحجاج وصار من أهل البيت.
+- [فطور في جدة](https://jeddah.naifalduraywish.com/breakfast.html): فول من مصر، وتميس من آسيا الوسطى، والاثنان على رصيف واحد.
+- [كافيهات جدة](https://jeddah.naifalduraywish.com/cafes.html): واحد قدامه نافورة، وواحد يسع 7 أشخاص، وواحد فيه قهوة لوز.
+- [جدة مع الأطفال](https://jeddah.naifalduraywish.com/kids.html): قرش فوق رؤوسهم، ومجسمات يركضون بينها.
+- [فعاليات جدة 2027](https://jeddah.naifalduraywish.com/events.html): سنة مواعيدها تحركت كثير، فكتبنا الجديد.
+- [أفضل وقت لزيارة جدة](https://jeddah.naifalduraywish.com/best-time.html): ينايرها 29 درجة، وبحرها ما يبرد.
+- [ليش سميت جدة بهذا الاسم؟](https://jeddah.naifalduraywish.com/why-jeddah.html): ثلاث روايات، وواحدة منها عليها كلام أهل اللغة.
+- [بيوت جدة من المرجان](https://jeddah.naifalduraywish.com/coral-houses.html): الجدار كان قاع بحر، والخشب جاء في السفن.
+
+## معالم
+- [جدة التاريخية (البلد)](https://jeddah.naifalduraywish.com/al-balad.html): تدخلها من جهة البحر، وتطلع منها من الباب الذي وراه مكة.
+- [بيت نصيف في جدة](https://jeddah.naifalduraywish.com/nasseef-house.html): 40 غرفة، ودرج يطلعه الجمل، وشجرة كانت عنوان البيت.
+- [متحف البحر الأحمر في جدة](https://jeddah.naifalduraywish.com/red-sea-museum.html): مبنى كان الموج يوصل بابه، والحاج يخلص فيه أوراقه.
+- [سوق العلوي وباب مكة وشارع قابل](https://jeddah.naifalduraywish.com/alawi-souq.html): بخور وتمور وذهب، على نفس الخط الذي مشاه الحاج.
+- [مساجد جدة التاريخية](https://jeddah.naifalduraywish.com/balad-mosques.html): واحد تشوف قدمه فوق راسك، وواحد قدمه تحت رجولك.
+- [نافورة جدة (الملك فهد)](https://jeddah.naifalduraywish.com/king-fahd-fountain.html): مبخرة كبيرة في البحر، والهواء هو الذي يوقفها.
+- [كورنيش جدة](https://jeddah.naifalduraywish.com/jeddah-corniche.html): البحر من جهة، ومجسمات مور وميرو من جهة، وما فيه تذكرة.
+- [المسجد العائم في جدة (مسجد الرحمة)](https://jeddah.naifalduraywish.com/floating-mosque.html): الناس نسيت اسمه الأول، وصارت تقول العائم.
+- [فقيه أكواريوم جدة](https://jeddah.naifalduraywish.com/fakieh-aquarium.html): القرش يمر فوق راسك وأنت ناشف.
+- [برج جدة](https://jeddah.naifalduraywish.com/jeddah-tower.html): وقف 6 سنين، ثم طلع في سنتين مثل كل اللي انبنى قبلها.
+- [متاحف جدة](https://jeddah.naifalduraywish.com/museums.html): واحد رقمي مقفل، وواحد في مول، وواحد فيه آلة بلا أوتار.
+
+## فصول الدليل
+- [الرئيسية](https://jeddah.naifalduraywish.com/): البداية والخريطة وحرارة البحر
+- [أسئلة عن جدة](https://jeddah.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم جدة](https://jeddah.naifalduraywish.com/landmarks.html): 30 معلمًا بمواعيدها
+- [قبل ما تجي](https://jeddah.naifalduraywish.com/before.html): 13 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://jeddah.naifalduraywish.com/eat.html): 56 مكانًا للأكل والقهوة
+- [السفرة الجداوية](https://jeddah.naifalduraywish.com/food.html): 16 صنفًا ومتى تؤكل
+- [البيت والسور والشعاب](https://jeddah.naifalduraywish.com/history.html): كيف انبنت ومن وين شربت
+- [البحر والأودية](https://jeddah.naifalduraywish.com/nature.html): من السطح إلى القاع
+- [الجديد والفعاليات](https://jeddah.naifalduraywish.com/new.html): وش شغال ووش تأجل
+- [جدة بالأرقام](https://jeddah.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [أهل جدة وصنعتهم](https://jeddah.naifalduraywish.com/people.html): الحرف والعادات والكلمات
+- [وش تاخذ معك](https://jeddah.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [المسارات](https://jeddah.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://jeddah.naifalduraywish.com/secrets.html): 26 معلومة قصيرة
+- [المجتمع](https://jeddah.naifalduraywish.com/society.html): العائلات والكرة والسينما
+- [الحكاية](https://jeddah.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الجولة](https://jeddah.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://jeddah.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://jeddah.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

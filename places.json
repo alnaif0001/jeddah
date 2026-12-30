@@ -1,0 +1,834 @@
+{
+ "city": "جدة",
+ "updated": "2026-12-30",
+ "source": "https://jeddah.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "nasseef",
+   "name": "بيت نصيف",
+   "area": "سوق العلوي، البلد",
+   "about": "درجه مصمم لتطلعه الجمال إلى السطح",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D9%86%D8%B5%D9%8A%D9%81%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/nasseef-house.html",
+   "note": "فترتان في صفحته الرسمية: 10 صباحًا إلى 1 ظهرًا، و5 إلى 9 مساءً. والسعر غير مذكور فيها",
+   "geo": [
+    21.484,
+    39.1876
+   ]
+  },
+  {
+   "id": "matbouli",
+   "name": "بيت المتبولي",
+   "area": "حارة اليمن، البلد",
+   "about": "بيت كان يستضيف الحجاج شهرًا كاملًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A8%D9%88%D9%84%D9%8A%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/coral-houses.html",
+   "geo": [
+    21.4836,
+    39.188
+   ]
+  },
+  {
+   "id": "shafii",
+   "name": "مسجد الشافعي",
+   "area": "حارة المظلوم، البلد",
+   "about": "منارته من القرن السابع الهجري",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/balad-mosques.html",
+   "geo": [
+    21.4848,
+    39.1893
+   ]
+  },
+  {
+   "id": "uthman",
+   "name": "مسجد عثمان بن عفان",
+   "area": "حارة المظلوم، البلد",
+   "about": "تحت أرضه سبع طبقات من المساجد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%A8%D9%86%20%D8%B9%D9%81%D8%A7%D9%86%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/balad-mosques.html",
+   "geo": [
+    21.4862,
+    39.1886
+   ]
+  },
+  {
+   "id": "bab-makkah",
+   "name": "باب مكة",
+   "area": "شرق البلد",
+   "about": "أول خطوة الحاج من جدة إلى مكة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A7%D8%A8%20%D9%85%D9%83%D8%A9%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/alawi-souq.html",
+   "geo": [
+    21.4824,
+    39.1925
+   ]
+  },
+  {
+   "id": "souq-alawi",
+   "name": "سوق العلوي",
+   "area": "من شارع قابل إلى سوق البدو، البلد",
+   "about": "نفس الخط اللي مشاه الحاج من البحر إلى باب مكة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/alawi-souq.html",
+   "geo": [
+    21.4838,
+    39.189
+   ]
+  },
+  {
+   "id": "red-sea-museum",
+   "name": "متحف البحر الأحمر في باب البنط",
+   "area": "باب البنط، غرب البلد",
+   "about": "من هنا كان الحاج ينزل من البحر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1%20%D9%81%D9%8A%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A8%D9%86%D8%B7%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/red-sea-museum.html",
+   "note": "مفتوح من 6 ديسمبر 2025. معرضه الأخير كان من الثلاثاء إلى الأحد، 10 صباحًا إلى 10 مساءً. وسعر الدخول العام ما لقيناه",
+   "geo": [
+    21.4839,
+    39.1836
+   ]
+  },
+  {
+   "id": "beit-jokhdar",
+   "name": "بيت جوخدار وبيوت الضيافة",
+   "area": "سوق العلوي وما حوله، البلد",
+   "about": "تنام في بيت من بيوت جدة القديمة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%AC%D9%88%D8%AE%D8%AF%D8%A7%D8%B1%20%D9%88%D8%A8%D9%8A%D9%88%D8%AA%20%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/coral-houses.html",
+   "note": "فنادق تعمل بالحجز. وأسعار الافتتاح في 2024 بدأت من 2,200 ريال لليلة، فاسأل عن السعر الحالي",
+   "geo": [
+    21.4843,
+    39.188
+   ]
+  },
+  {
+   "id": "tariq-abdulhakim",
+   "name": "مركز طارق عبدالحكيم",
+   "area": "البلد",
+   "about": "متحف لملحن أخذ جائزة اليونسكو للموسيقى",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B7%D8%A7%D8%B1%D9%82%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%AD%D9%83%D9%8A%D9%85%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/museums.html",
+   "note": "التذكرة 30 ريالًا بحسب صفحة في سبتمبر 2026، وما لقينا ساعاته مكتوبة",
+   "geo": [
+    21.4862,
+    39.1872
+   ]
+  },
+  {
+   "id": "teamlab",
+   "name": "تيم لاب بلا حدود",
+   "area": "ميدان الثقافة على بحيرة الأربعين",
+   "about": "لوحات تتغير مع الفصل، والمكان مقفل مؤقتًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%8A%D9%85%20%D9%84%D8%A7%D8%A8%20%D8%A8%D9%84%D8%A7%20%D8%AD%D8%AF%D9%88%D8%AF%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/museums.html",
+   "note": "مقفل مؤقتًا من 16 نوفمبر 2026 بلا موعد رجوع، بحسب موقعه الرسمي",
+   "geo": [
+    21.4895,
+    39.1845
+   ]
+  },
+  {
+   "id": "arbaeen",
+   "name": "بحيرة الأربعين",
+   "area": "غرب البلد وشماله",
+   "about": "ذيل من البحر دخل المدينة، والشغل فيه قائم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/red-sea-museum.html",
+   "note": "المرحلة الثانية من المشروع كانت جارية في يونيو 2026",
+   "geo": [
+    21.49,
+    39.1825
+   ]
+  },
+  {
+   "id": "khuzam",
+   "name": "قصر خزام",
+   "area": "النزلة اليمانية، جنوب البلد",
+   "about": "هنا وُقّعت أول اتفاقية امتياز للنفط",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%AE%D8%B2%D8%A7%D9%85%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/museums.html",
+   "note": "لم نجد صفحة من 2025 أو 2026 تؤكد أن المتحف يستقبل الزوار، فاعتبره واجهة تمر عليها إلى أن تتأكد",
+   "geo": [
+    21.4655,
+    39.189
+   ]
+  },
+  {
+   "id": "tayebat",
+   "name": "متحف الطيبات",
+   "area": "مدينة الطيبات العالمية للعلوم والمعرفة",
+   "about": "12 مبنى حجازيًا وأكثر من 365 قاعة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/museums.html",
+   "note": "كان يستقبل الزوار بحسب خبر في 24 يونيو 2026، ولم نجد ساعات منشورة",
+   "geo": [
+    21.569,
+    39.18
+   ]
+  },
+  {
+   "id": "fountain",
+   "name": "نافورة الملك فهد",
+   "area": "كورنيش الحمراء",
+   "about": "قاعدتها على شكل مبخرة، والهواء هو اللي يوقفها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%A7%D9%81%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/king-fahd-fountain.html",
+   "note": "تشتغل يوميًا من 6 مساءً إلى بعد منتصف الليل بحسب سعوديبيديا",
+   "geo": [
+    21.5157,
+    39.145
+   ]
+  },
+  {
+   "id": "sculptures",
+   "name": "متحف المجسمات",
+   "area": "الكورنيش الجديد",
+   "about": "هنري مور وميرو وكالدر في الهواء الطلق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AC%D8%B3%D9%85%D8%A7%D8%AA%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/jeddah-corniche.html",
+   "geo": [
+    21.548,
+    39.137
+   ]
+  },
+  {
+   "id": "rahma",
+   "name": "مسجد الرحمة",
+   "area": "حي الشاطئ، الكورنيش الشمالي",
+   "about": "يسمونه العائم، وكان له اسم قبل هذا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D8%A9%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/floating-mosque.html",
+   "geo": [
+    21.6495,
+    39.1012
+   ]
+  },
+  {
+   "id": "corniche-mosque",
+   "name": "مساجد الوكيل على الكورنيش",
+   "area": "كورنيش جدة",
+   "about": "واحد منها أخذ جائزة الآغا خان",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%A7%D8%AC%D8%AF%20%D8%A7%D9%84%D9%88%D9%83%D9%8A%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/floating-mosque.html",
+   "geo": [
+    21.597069,
+    39.105387
+   ]
+  },
+  {
+   "id": "hajj-terminal",
+   "name": "صالة الحجاج والبينالي",
+   "area": "مطار الملك عبدالعزيز، الصالة الغربية",
+   "about": "سقفها 210 خيمة، والمطار تحتها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%AC%20%D9%88%D8%A7%D9%84%D8%A8%D9%8A%D9%86%D8%A7%D9%84%D9%8A%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/museums.html",
+   "note": "الصالة الغربية تفتح للجمهور وقت البينالي، والقادم يبدأ 1 نوفمبر 2027. ولم نجد زيارات منظمة لها في غير وقته",
+   "geo": [
+    21.685,
+    39.15
+   ]
+  },
+  {
+   "id": "hayy-jameel",
+   "name": "حي جميل",
+   "area": "حي المحمدية، شارع أروى بنت عبدالمطلب",
+   "about": "فن وسينما مستقلة والدخول مجاني",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%AC%D9%85%D9%8A%D9%84%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/museums.html",
+   "note": "من الأربعاء إلى الإثنين، 2 ظهرًا إلى 10 مساءً، والثلاثاء مغلق، بحسب موقعه (قرئ 30 ديسمبر 2026)",
+   "geo": [
+    21.633,
+    39.13
+   ]
+  },
+  {
+   "id": "obhur",
+   "name": "شرم أبحر",
+   "area": "أبحر، شمال جدة",
+   "about": "ابن جبير رسى هنا قبل أكثر من 800 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%85%20%D8%A3%D8%A8%D8%AD%D8%B1%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/beaches.html",
+   "geo": [
+    21.715,
+    39.105
+   ]
+  },
+  {
+   "id": "jeddah-tower",
+   "name": "برج جدة",
+   "area": "شمال جدة، قرب أبحر",
+   "about": "وقف 6 سنين ثم رجع يطلع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%AC%20%D8%AC%D8%AF%D8%A9%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/jeddah-tower.html",
+   "note": "تحت الإنشاء والدخول غير متاح للزوار",
+   "geo": [
+    21.7339,
+    39.0829
+   ]
+  },
+  {
+   "id": "islamic-arts",
+   "name": "متحف دار الفنون الإسلامية",
+   "area": "جدة بارك",
+   "about": "15 قرنًا من الفن داخل مول",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/museums.html",
+   "note": "يوميًا من 10 صباحًا إلى 11 مساءً والجمعة من 5 مساءً، بحسب سعوديبيديا في 2023. وخبر في مارس 2026 يذكره قائمًا",
+   "geo": [
+    21.548,
+    39.166
+   ]
+  },
+  {
+   "id": "south-corniche",
+   "name": "الكورنيش الجنوبي وشاطئ السيف",
+   "area": "جنوب جدة",
+   "about": "البحر اللي ينساه أهل الشمال",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%20%D9%88%D8%B4%D8%A7%D8%B7%D8%A6%20%D8%A7%D9%84%D8%B3%D9%8A%D9%81%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/beaches.html",
+   "geo": [
+    21.27,
+    39.135
+   ]
+  },
+  {
+   "id": "zawiya97",
+   "name": "زاوية 97",
+   "area": "جنب بيت نصيف، البلد",
+   "about": "ورش تنقش فيها الجص بيدك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B2%D8%A7%D9%88%D9%8A%D8%A9%2097%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/nasseef-house.html",
+   "geo": [
+    21.4841,
+    39.1874
+   ]
+  },
+  {
+   "id": "mimar",
+   "name": "مسجد المعمار",
+   "area": "أول شارع العلوي من الغرب، حارة المظلوم",
+   "about": "تطلع له بدرج من جهة وتدخله من الشارع من جهة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%A7%D8%B1%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/balad-mosques.html",
+   "geo": [
+    21.4842,
+    39.1862
+   ]
+  },
+  {
+   "id": "fish-market",
+   "name": "حراج السمك",
+   "area": "سوق السمك جنب ميناء جدة الإسلامي",
+   "about": "ساعة وحدة في اليوم، من 1 إلى 2 ظهرًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B3%D9%85%D9%83%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/seafood.html",
+   "note": "الحراج يومي من 1 إلى 2 ظهرًا بحسب عرب نيوز في 29 أغسطس 2025",
+   "geo": [
+    21.476,
+    39.177
+   ]
+  },
+  {
+   "id": "inma-stadium",
+   "name": "ملعب الإنماء (الجوهرة)",
+   "area": "مدينة الملك عبدالله الرياضية، شمال جدة، نحو 3 كم من المطار",
+   "about": "جوهرة من برا، وروشان البلد في التفاصيل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%84%D8%B9%D8%A8%20%D8%A7%D9%84%D8%A5%D9%86%D9%85%D8%A7%D8%A1%20%28%D8%A7%D9%84%D8%AC%D9%88%D9%87%D8%B1%D8%A9%29%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/events.html",
+   "note": "للمباريات والفعاليات بتذكرة. لُعبت فيه مباراة الاتحاد والشباب في 21 ديسمبر 2026. ما لقينا صفحة تذكر جولات للزوار",
+   "geo": [
+    21.763,
+    39.164
+   ]
+  },
+  {
+   "id": "circuit-marina",
+   "name": "حلبة الكورنيش ومرسى اليخوت",
+   "area": "حي الشاطئ، شمال الكورنيش جنب مسجد الرحمة",
+   "about": "مضمار فورمولا 1 جنبه ممشى تدخله بلا تذكرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%84%D8%A8%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D9%88%D9%85%D8%B1%D8%B3%D9%89%20%D8%A7%D9%84%D9%8A%D8%AE%D9%88%D8%AA%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/jeddah-corniche.html",
+   "note": "ممشى المرسى مفتوح بلا تذكرة دخول، والمواقف برسوم (دليل محدّث في 16 يوليو 2026). الحلبة تُدخل أيام السباقات، والقادم فورمولا 1 من 19 إلى 21 مارس 2027",
+   "geo": [
+    21.634,
+    39.104
+   ]
+  },
+  {
+   "id": "fakieh-aquarium",
+   "name": "فقيه أكواريوم",
+   "area": "الكورنيش الشمالي، عند دوار النورس",
+   "about": "تشوف سكان الشعاب بلا ما تتبلل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%82%D9%8A%D9%87%20%D8%A3%D9%83%D9%88%D8%A7%D8%B1%D9%8A%D9%88%D9%85%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/fakieh-aquarium.html",
+   "note": "السبت إلى الخميس 10 صباحًا إلى 11 مساءً، والجمعة من 1:30 ظهرًا، بحسب دليل نُشر في 19 أبريل 2026. أوقات رمضان تختلف",
+   "geo": [
+    21.571,
+    39.11
+   ]
+  },
+  {
+   "id": "qabil-street",
+   "name": "شارع قابل",
+   "area": "البلد، على رأس سوق العلوي",
+   "about": "77 مترًا طلعت منها بيوت تجارة كبيرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%82%D8%A7%D8%A8%D9%84%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/alawi-souq.html",
+   "note": "شارع سوق مفتوح للمشي، والمحلات لكل واحد وقته. ما لقينا صفحة تذكر ساعات موحدة",
+   "geo": [
+    21.4843,
+    39.186
+   ]
+  },
+  {
+   "id": "b-forn-sheikh",
+   "name": "فرن الشيخ",
+   "area": "شارع الذهب، البلد",
+   "about": "بدأ الفرن قبل أكثر من 100 سنة مع يوسف شكري شيخ الخبازين، واليوم يشغّله أبناؤه وأحفاده. اطلب خبز الحب بالشمر والحبة السوداء والشابورة وهي تطلع حارة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%B1%D9%86%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-foul-fattah",
+   "name": "فول فتاح",
+   "area": "شارع الذهب، البلد",
+   "about": "فول وتميس ومعصوب ومطبق في قلب البلد، وأهل السوق يفطرون عنده قبل ما تفتح الدكاكين. فترتين باليوم: صباحية توقف قبل الظهر ومسائية من المغرب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D9%81%D8%AA%D8%A7%D8%AD%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-basali",
+   "name": "مطعم البصلي للأسماك",
+   "area": "سوق باب مكة، البلد",
+   "about": "فتح سنة 1949 يخدم الحجاج النازلين من الميناء، وباقي في بيته بباب مكة بلا فروع. تاخذ رقم، تختار سمكتك من العرض، والحريد بالتمر هندي هو طلب العارفين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%B5%D9%84%D9%8A%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A8%D8%A7%D8%A8%20%D9%85%D9%83%D8%A9%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-baeshen-fish",
+   "name": "مطعم باعشن للأسماك",
+   "area": "زقاق الحواتين، آخر سوق الندى",
+   "about": "تختار السمك بالوزن وينشوي أو ينقلي، ويجيك معه رز أبيض ورز أحمر. الجلسة عربية على الأرض في مجالس صغيرة، قريب من مدخل البلد الشمالي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%A7%D8%B9%D8%B4%D9%86%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-baeissa",
+   "name": "محل باعيسى للرأس المندي",
+   "area": "سوق الندى، البلد",
+   "about": "محل على طبق واحد: راس مندي، ومعه راس حنيذ وكوارع وكبدة لمن يحب. يفتح من 6 الصباح، يعني فطور ثقيل على عادة أهل السوق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A7%D8%B9%D9%8A%D8%B3%D9%89%20%D9%84%D9%84%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%8A%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%86%D8%AF%D9%89%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-shadwi",
+   "name": "مندي الشدوي",
+   "area": "باب مكة، البلد",
+   "about": "بدأ سنة 1958 بطاولة على زاوية الشارع، ويديره اليوم الجيل الثالث من نفس العائلة. يبيع نحو 200 راس في اليوم على الفحم، وكثير من الأيام يخلص قبل الظهر، فتعال بدري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%AF%D9%88%D9%8A%20%D9%84%D9%84%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%8A%20%D8%A8%D8%A7%D8%A8%20%D9%85%D9%83%D8%A9%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-irth",
+   "name": "إرث",
+   "area": "بيت الكتّاب، شارع الذهب",
+   "about": "مطعم ومتجر داخل بيت الكتّاب بعد ترميمه، وقائمته تلف على مناطق المملكة في سفرة واحدة. من البحر جرّب الكزبرية وحمسة الروبيان، واختم بالمرسة بعسل السدر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Irth%20Cafe%20Al%20Balad%20Jeddah%20%D8%A5%D8%B1%D8%AB%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-minaa",
+   "name": "ميناء",
+   "area": "جنب بيت نصيف، البلد",
+   "about": "تطلع له درج ضيق في بيت قديم على يسار بيت نصيف، والمكان كله يجلس فيه نحو 7 أشخاص. كوكيز يُخبز بعد ما تطلبه ومعه آيسكريم بالمستكة، وركن صغير لتذكارات المراكب الشراعية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Minaa%20Cafe%20Al%20Balad%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-layali",
+   "name": "ليالي تاريخية",
+   "area": "زقاق القابلي، البلد",
+   "about": "سطح بيت قديم مليان تحف، ومنه تشوف الرواشين والمنارات من فوق. أحلى وقت قبل المغرب بشوي، ومعك قهوة عربية أو تركية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%D8%AC%D8%AF%D8%A9%20Historic%20Nights%20Cafe",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-ziryab",
+   "name": "بيت زرياب",
+   "area": "البلد",
+   "about": "بيت حجازي رواشينه زرقا، تشرب فيه قهوة سعودية وتلقى نفسك وسط أمسية شعر أو عزف. اسأل عن جدولهم قبل ما تروح، وليالي الخميس والجمعة هي الأنشط.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%B2%D8%B1%D9%8A%D8%A7%D8%A8%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20Beit%20Ziryab",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-sobia-bar",
+   "name": "سوبيا بار",
+   "area": "شمال سوق العلوي، البلد",
+   "about": "محل كامل للسوبيا، مشروب الشعير الحجازي اللي أغلب الناس ما تعرفه إلا في رمضان. له نكهات متعددة وآيسكريم. لوحات الجدران لفنانين محليين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sobia%20Bar%20Al%20Balad%20Jeddah%20%D8%B3%D9%88%D8%A8%D9%8A%D8%A7%20%D8%A8%D8%A7%D8%B1",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-nakhat-turathna",
+   "name": "نكهة تراثنا",
+   "area": "ساحة البيعة، البلد",
+   "about": "صور قديمة لجدة على الجدران وأكل بيت: فول وحب ومطبق وورق عنب بالتمر هندي. في رمضان يفتح بوفيه إفطار قريب من بسطات البلد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%86%D9%83%D9%87%D8%A9%20%D8%AA%D8%B1%D8%A7%D8%AB%D9%86%D8%A7%20Granny%E2%80%99s%20Cuisine%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-diyab",
+   "name": "مقهى دياب",
+   "area": "البلد",
+   "about": "وليد دياب بدأ بكشك صغير يبيع القهوة، ثم فتح مقهاه في البلد. اشتهر بقهوة اللوز، المشروب اللي يكثر طلبه أول السنة الهجرية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%AF%D9%8A%D8%A7%D8%A8%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20Diyab%20Cafe",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-shakir",
+   "name": "شاورما شاكر الجزيرة",
+   "area": "الرويس، وفرع في حي الفيصلية",
+   "about": "يلف الشاورما من السبعينات، واللحم هو طلبه الأصلي في صامولي محمّص وثوم وطحينة. ما يبيع مشروبات غازية، بدالها عصير طازج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D8%B4%D8%A7%D9%83%D8%B1%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%88%D9%8A%D8%B3%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-fish-market",
+   "name": "سوق السمك المركزي",
+   "area": "البغدادية الغربية",
+   "about": "تشتري السمك من البسطة، ينظفونه لك، وتاخذه للمطبخ اللي جنبها يشويه أو يقليه. تعال قبل 8 الصباح تلحق صيد البحر الأحمر من هامور وسمك صغير وروبيان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D9%85%D9%83%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-gateway",
+   "name": "بوابة القهوة",
+   "area": "سوق العلوي، البلد",
+   "about": "وقفة قهوة وسط سوق العلوي، جلساتها داخل وبرّا على ممر السوق. أبوابها مفتوحة على مدار اليوم حسب صفحة التقييمات، فتنفع لو طلعت من البلد متأخر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gateway%20Coffee%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-one-fifteen",
+   "name": "1/15 مقهى الجوار",
+   "area": "زقاق أبو الحمايل، البلد",
+   "about": "مقهى حارة صغير يحمّس بن محلي ويقدم القهوة العربية جنب المختصة. يفتح من 2 الظهر، وفيه جلسة برّا على الزقاق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=1/15%20Neighborhood%20cafe%20Al%20Balad%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-roshan",
+   "name": "مقهى روشان",
+   "area": "بيت باعشن، البلد",
+   "about": "مقهى داخل بيت باعشن، تجلس بين قطع قديمة وزخارف الجدران وتشرب قهوة سعودية مع حلا محلي. وقفة زينة بين بيت وبيت وأنت تمشي البلد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Roshan%20Cafe%20%D8%A8%D9%8A%D8%AA%20%D8%A8%D8%A7%D8%B9%D8%B4%D9%86%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-alnay",
+   "name": "الناي كافيه",
+   "area": "مركز المحمل، البلد",
+   "about": "في الدور الخامس من مركز المحمل، فوق زحمة السوق وضجته. لاتيه وكيكة عسل وسعر معقول، والجمعة ما يفتح إلا العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Alnay%20Cafe%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%84%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "b-tamees-house",
+   "name": "تميس هاوس",
+   "area": "شارع الأمير فواز، جنوب شرق جدة",
+   "about": "مطعم حجازي مضيء وواسع بعيد عن وسط المدينة، يفتح من 5 الفجر إلى نص الليل، وهو في قائمة دليل ميشلان لجدة. ابدأ بالقهوة السعودية والتمر، ثم كباب الدجاج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tamees%20House%20%D8%AA%D9%85%D9%8A%D8%B3%20%D9%87%D8%A7%D9%88%D8%B3%20%D8%AC%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D9%81%D9%88%D8%A7%D8%B2",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-samia",
+   "name": "طبق سامية",
+   "area": "حي الزهراء",
+   "about": "طبيخ حجازي على وصفات قديمة، في مكان عصري جلساته قريبة من الأرض وسعره خفيف. اطلبوا البريك باللحم للطاولة كلها، فطيرة وجهها لامع وفوقها عسل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Samia%27s%20Dish%20Jeddah%20Al%20Zahra",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-tofareya",
+   "name": "توفرية",
+   "area": "شارع الأمير سلطان، حي الزهراء",
+   "about": "تدخل من باب خشب بين عمارات الزجاج، وتلقى طاولات ملوّنة وجدارية لقرية قديمة. ابدأ بالبف الحجازي المحشي باللحم، وبعده المرقوق بالخضار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tofareya%20Jeddah%20Al%20Zahra",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-tatima-jastaniah",
+   "name": "تطيمة جستنية",
+   "area": "حي السلامة",
+   "about": "التطيمة عشا أهل الحجاز الخفيف في آخر الليل: أجبان ومش وزيتون وبليلة وخبز، وهنا مرتبة لك في صحون. الجلسة على الأرض، وتقدر تأخذ معك لبنية وهريسة وسمسمية ومربّى من شغلهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tatemat%20Jastaniah%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-yaza",
+   "name": "يازا",
+   "area": "شارع الأمير سلطان، حي السلامة",
+   "about": "يستقبلونك بالتمر والقهوة، وبعدها أكل سعودي بلمسة جديدة. جرّب موزة الخروف مع الدبيازة الحجازية، والمنتو المشوي بصوص الليمون.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Yaza%20Restaurant%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-faseelah",
+   "name": "فسيلة",
+   "area": "حي الروضة",
+   "about": "كان متحفًا للتراث وصار مطعمًا، وفيه أكثر من 300 قطعة، منها ساعة مكتب الملك فيصل وحقيبة سفر للملك سلمان. المقلقل يجيك في مغش فخار ومعه خبز تقطّعه بيدك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Faseelah%20Breakfast%20Jeddah%20Al%20Rawdah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-atareek",
+   "name": "أتاريك",
+   "area": "حي الفيصلية",
+   "about": "سفرة خاصة في مكان متأثر بالبيت الحجازي، وما تدخله إلا بحجز مسبق. من المشروبات قهوة اللوز بالهيل والقرفة، تنشرب في فناجين صغيرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Atareek%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-hareed",
+   "name": "حريد",
+   "area": "متفرع من شارع الأمير سعود الفيصل",
+   "about": "مطعم حارة ترتاح له العوائل، داخل شوي عن الشوارع الكبيرة وفيه جلسة برّا. عنده سليق باللحم وكبسة مخبوصة تجيك في فخار، ولا يغرّك الاسم، هذا مطعم لحم ومشاوي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hareed%20Restaurant%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-nakhat-marga",
+   "name": "نكهة مرقة",
+   "area": "حي النعيم، وفرع في حي الواحة",
+   "about": "للي نفسه في مرق البيت: لحم وبصل على نار هادية ومعه جريش. المكان بسيط والاهتمام كله بالأكل، وختامها عصيدة أو مرسة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nakhat%20Marga%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-gadri",
+   "name": "القدري للمعصوب",
+   "area": "حي الرحاب",
+   "about": "شباك سيارات شغّال 24 ساعة، تاخذ منه العريكة وأنت في مكانك. العريكة الملكية تمر وبُر وفوقها عسل وحليب مكثف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Masoub%20Al%20Gadri%20Jeddah%20Al%20Rehab",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-sandib",
+   "name": "سنديب",
+   "area": "حي الحمدانية",
+   "about": "هنا يطبخون الرز البخاري على الطريقة القديمة، في مكان جديد ومضيء. دجاج متبّل يدور على السيخ وينحط فوق الرز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sandib%20Bukhari%20Jeddah%20Al%20Hamadaniyah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-yemeni-village",
+   "name": "القرية اليمنية",
+   "area": "حي الأندلس",
+   "about": "ثلاثة أدوار فوقها سطح، وشبابيك خشب وفوانيس طين، والعاملون باللبس اليمني. الفحسة والمغش يوصلونك في قدر حجر يغلي، وخبز الملوّح على حسابهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Yemeni%20Village%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-ashwag",
+   "name": "أشواق",
+   "area": "جدة",
+   "about": "مطعم تركي مفتوح من 1975، ديكوره قديم وجلساته هادية للعوائل. الإسكندر هو الطبق: لحم على خبز تركي بالسمن وصوص الطماطم والزبادي، وبعده رز بحليب وشاي تركي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ashwag%20Restaurant%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-alkofeia",
+   "name": "الكوفية",
+   "area": "حي الروضة",
+   "about": "مطبخ فلسطيني زحمته عوائل، من الفطور إلى ما بعد نص الليل. مقلوبة باللحم أو الدجاج، ومناقيش وحمص ولبنة تنحط في النص للكل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Alkofeia%20Restaurant%20Jeddah%20Al%20Rawdah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-meez",
+   "name": "ميز",
+   "area": "شارع سلطان، حي المحمدية",
+   "about": "صحون شامية وسعودية بمكونات من البلد، في مكان بسيط كأنه بيت وسعره معقول. المازات محسوبة للمشاركة فتعالوا جماعة، وختامها حلا التمر الدافي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Meez%20Restaurant%20Jeddah%20Sultan%20Street",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-twina",
+   "name": "توينا",
+   "area": "كورنيش الحمراء، وفرع في نادي جدة لليخوت",
+   "about": "توقف قدام ثلاجة السمك، تختار سمكتك وتقول كيف تبغاها، والحريد على الشوي مع ليمون يكفي. فرع الحمراء كله زجاج وقريب من البحر، وفرع نادي اليخوت شبابيكه كبيرة ومكانه للمشي بعد الأكل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Twina%20Seafood%20Jeddah%20Corniche",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-fish-market",
+   "name": "فيش ماركت",
+   "area": "فندق إنتركونتيننتال، كورنيش الحمراء",
+   "about": "السمك والمحار معروض على الثلج من البحر الأحمر، تختار وهم يقلون أو يشوون. الطاولة تطل على الكورنيش ونافورة الملك فهد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fish%20Market%20InterContinental%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-qulzum",
+   "name": "أسماك القلزم",
+   "area": "شارع الأمير سلطان، حي النهضة",
+   "about": "بدأ محل سمك متواضع وكبر حتى صار داخله سوق سمك تتمشى فيه وقت أكلك. طواجن بالكريمة ومشاوي، والباقي على صيد اليوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Qalzam%20Fisheries%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-tharaa",
+   "name": "أسماك ثراء",
+   "area": "حي النسيم",
+   "about": "أسسته ثراء جستنية على وصفات سعودية بلمسة من عندها، وله فروع في جدة ومكة. واشتهر بصيادية يقولون إنها الأكبر في العالم، فهي أول ما ينطلب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Asmak%20Tharaa%20Jeddah%20Al%20Naseem",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-alaaly",
+   "name": "العالي للأسماك",
+   "area": "حي الروضة",
+   "about": "للمناسبات أكثر من غداء سريع: سمك بنكهة حجازية وجلسة مرتبة وإطلالة. الصيادية والجمبري المشوي هي الأساس، وثيرميدور السلطعون للي يحب الكريمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Alaaly%20Seafood%20Restaurant%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-anbariya",
+   "name": "العنبرية",
+   "area": "ذهبان، شمال جدة",
+   "about": "مشوار بحد ذاته: سوق سمك حي تختار منه، وعشش خاصة للعائلة، ومكان يلعب فيه العيال. ما هو غداء سريع، فرّغ له العصر كله.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Anbariya%20Seafood%20Park%20Dahban",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-nakheel",
+   "name": "النخيل",
+   "area": "الكورنيش، حي الشاطئ",
+   "about": "صالة كبيرة أثاثها خشب كأنك في حديقة، وقدامك المارينا. تبولة ومتبل وورق عنب وكباب، أكل يرضي الكبير والصغير في طلعة الكورنيش.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Nakheel%20Restaurant%20Jeddah%20Corniche",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-culture-cafe",
+   "name": "كلتشر كافيه",
+   "area": "كورنيش الحمراء",
+   "about": "تراس على البحر ونافورة الملك فهد قدامك، تعال بعد المغرب إذا نوّرت. قهوة وحلا، والمنظر هو السبب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Culture%20Cafe%20Jeddah%20Al%20Hamra%20Corniche",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-telad",
+   "name": "تلاد",
+   "area": "حي الشاطئ",
+   "about": "الدور الأعلى يطل على حلبة الفورمولا 1، فاطلع له مباشرة. لمسات سعودية قديمة في الديكور، ولاتيه بالطحينة وحلا الكنافة بالبوراتا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Telad%20Cafe%20Jeddah%20Ash%20Shati",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-la-boutique-aysh",
+   "name": "لا بوتيك، أكاديمية عيش",
+   "area": "حي جميل، حي المحمدية",
+   "about": "أهل جدة يسمّون الخبز «عيش»، ومنه اسم الأكاديمية اللي أسستها الخبازة سمية شويل. لا بوتيك هو مقهاها داخل حي جميل، والدروس لمن يبغى يعجن بيده.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Aysh%20Academy%20Hayy%20Jameel%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-sofias",
+   "name": "صوفيا بيسترو",
+   "area": "حي جميل، حي المحمدية",
+   "about": "فوق المطعم مقهى فيه مكتبة وركن للكتابة، تجلس فيه قبل فيلم أو معرض في حي جميل. وتحت مطبخ متوسطي بلا بلاستيك، بولونيزه على النار 8 ساعات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sofia%27s%20Bistro%20Hayy%20Jameel%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-raheb",
+   "name": "راهب",
+   "area": "حي الحمراء",
+   "about": "جدرانه لوحات من أزقة البلد وصخور العلا، وفي الوسط فرن بزجاج تشوف الخبازة وهي تشتغل. أيام تلقى جلسة كولاج مفتوحة، وبالليل شطرنج ودومينو، وموية زمزم للضيوف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Raheb%20Cafe%20Jeddah%20Al%20Hamra",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-goodhood",
+   "name": "قودهود",
+   "area": "جدة",
+   "about": "فكرته طلعت من جمعة عائلة: كتب وقهوة وموسيقى في مكان واحد. لاتيه بالهيل وبن سعودي، وألعاب طاولة، ولفة قرفة حجمها كبير جدًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=GoodHood%20Cafe%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-fox-irish",
+   "name": "فوكس آند آيرش",
+   "area": "داخل سوبرماركت الكعكي، حي الصفا",
+   "about": "ركن في سوبرماركت فتح أول رمضان في فبراير 2026، وأربعة أيام ما جاه أحد. ثم انتشر مقطع عنه وصار الطابور قبل الفتح على الساوردو ولفات القرفة، والخبّازان من السويد وويلز يعجنون كل شي بأنفسهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fox%20%26%20Irish%20Bakery%20Jeddah%20Al%20Kaki",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-mughal-biryani",
+   "name": "مغل برياني",
+   "area": "حي العزيزية",
+   "about": "محل صغير عمره 34 سنة يفتح قرابة 1 ظهرًا ويقفل بعد ساعة، والطابور يبدأ من 11. قدور برياني حيدر آبادي باللحم أو الدجاج، وإذا خلصت القدور ما فيه غيرها إلى بكرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mughal%20Biryani%20Al%20Aziziyah%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "n-naji-alharbi",
+   "name": "ناجي الحربي للكباب",
+   "area": "طريق الأمير متعب بن عبدالعزيز، حي الصفا",
+   "about": "اسم في الكباب من 1951، وهذا فرع حي الصفا اللي يسهر إلى 2 الليل. خذ الكباب مع الخبز والطحينة، أو ساندويتش أوصال وأنت ماشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%A7%D8%AC%D9%8A%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D9%8A%20%D9%84%D9%84%D9%83%D8%A8%D8%A7%D8%A8%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B5%D9%81%D8%A7%20%D8%AC%D8%AF%D8%A9",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "g-cup-couch",
+   "name": "كب آند كاوتش",
+   "area": "حي السلامة",
+   "about": "محمصة ومقهى فتحها 3 من نفس العائلة، والبن يُحمّص عندهم. كنبات مريحة ورف ألعاب طاولة كبير، والدور الثاني أهدأ إذا معك شغل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cup%20%26%20Couch%20Cafe%20and%20Roastery%20As%20Salamah%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "g-meraki",
+   "name": "ميراكي أرتيزان",
+   "area": "سيتي يارد، حي الروضة",
+   "about": "يحمّصون البن ويسوون الشوكولاتة ويخبزون، كله تحت سقف واحد. اطلب القهوة وخذ معها قطعة من شوكولاتة الساوردو.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Meraki%20Artisan%20City%20Yard%20Ar%20Rawdah%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "g-caffeine-lab",
+   "name": "كافيين لاب",
+   "area": "حي الزهراء",
+   "about": "من أوائل مقاهي القهوة المختصة في جدة، من 2014، قبل ما يصير في كل شارع محمصة. ركز على المقطّرة من محصول واحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Caffeine%20Lab%20Az%20Zahra%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "g-sesam",
+   "name": "سيسام",
+   "area": "حي المحمدية",
+   "about": "العجين يتجهز من الصباح الباكر، والمعجنات مصفوفة قدامك على الكاونتر. جرب خبز القرد: فستق وحلاوة طحينية وجبن كريمي وبرالين، وحلاه قوي فقسمه مع أحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SESAM%20bakery%20Al%20Mohammadiyyah%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "g-hakan",
+   "name": "مستر هاكان",
+   "area": "أبحر الجنوبية، على الماء",
+   "about": "تركي على البحر بجلسات خارجية واسعة، ومفتوح 24 ساعة حسب صفحته. قشطة وعسل مع خبز حار هي أكثر شي يمدحونه. الجلسة الداخلية فيها شيشة، فاختر الخارجية مع العيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mr%20Hakan%20Turkish%20Restaurant%20Abhur%20Al%20Janubiyah%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "g-papaya",
+   "name": "بابايا",
+   "area": "جدة",
+   "about": "مكان كبير كأنه غابة، شجر ونوافير وسقف يدخل منه الضوء. القائمة خليط من كل بلد، والذي يهمك منها طبق «إندو ميكس»: 4 أكلات إندونيسية في صحن واحد، منها الريندانغ وسمبل الروبيان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Papaya%20restaurant%20Jeddah",
+   "page": "https://jeddah.naifalduraywish.com/eat.html"
+  }
+ ]
+}
